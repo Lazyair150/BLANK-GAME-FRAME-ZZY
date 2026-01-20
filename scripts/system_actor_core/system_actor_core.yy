@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"system_actor_core",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"system_actor_core",
+  "parent":{
+    "name":"容器生命周期",
+    "path":"folders/容器/容器生命周期.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

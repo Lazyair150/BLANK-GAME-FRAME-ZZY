@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_read_cfg",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_read_cfg",
+  "parent":{
+    "name":"路径管理",
+    "path":"folders/游戏脚本/路径管理.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

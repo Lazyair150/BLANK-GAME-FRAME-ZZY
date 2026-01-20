@@ -1,0 +1,1 @@
+scr_anim_pawn_move();

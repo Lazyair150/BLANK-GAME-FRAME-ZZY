@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"actor_create",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"actor_create",
+  "parent":{
+    "name":"actor开头",
+    "path":"folders/容器/actor开头.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

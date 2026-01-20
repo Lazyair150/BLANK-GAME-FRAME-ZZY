@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__check_ui_exists",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__check_ui_exists",
+  "parent":{
+    "name":"UI管理器",
+    "path":"folders/UI管理器.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

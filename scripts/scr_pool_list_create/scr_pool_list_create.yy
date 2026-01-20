@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_pool_list_create",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_pool_list_create",
+  "parent":{
+    "name":"列表管理",
+    "path":"folders/容器/列表管理.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

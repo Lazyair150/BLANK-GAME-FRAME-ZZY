@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_object_pool_pop",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_object_pool_pop",
+  "parent":{
+    "name":"对象池",
+    "path":"folders/容器/对象池.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

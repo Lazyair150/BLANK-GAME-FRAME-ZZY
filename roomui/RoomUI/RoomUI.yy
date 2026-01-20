@@ -1,0 +1,48 @@
+{
+  "$GMRoomUI":"",
+  "%Name":"RoomUI",
+  "children":[
+    {"$GMRUILayer":"v1","%Name":"UI_DIALOG","alignItems":2,"children":[],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"UI_DIALOG","nodeColour":4291578098,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+    {"$GMRUILayer":"v1","%Name":"UI_OPTION","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"FlexPanel_4","alignItems":3,"children":[
+            {"$GMRFlexPanel":"","%Name":"FP_exits","alignItems":2,"children":[
+                {"$GMRFlexPanel":"","%Name":"text_exit","alignItems":2,"children":[
+                    {"$GMRTextItem":"v3","%Name":"text_7CC04B58","alignment":0,"charSpacing":0.0,"colour":4278190080,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"fnt_1","path":"fonts/fnt_1/fnt_1.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_7CC04B58","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"text":"EXIT\r\n","wrap":false,"x":0.0,"y":0.0,},
+                  ],"flexDirection":0,"height":{"unit":3,"value":69.0,},"justifyContent":1,"name":"text_exit","nodeColour":4294068378,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":349.0,},},
+                {"$GMRInstance":"v4","%Name":"inst_2DAD83","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2DAD83","objectId":{"name":"btn_UI_comp_click","path":"objects/btn_UI_comp_click/btn_UI_comp_click.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+              ],"flexDirection":0,"height":{"unit":3,"value":100.0,},"justifyContent":1,"name":"FP_exits","nodeColour":4290070770,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":100.0,},},
+            {"$GMRFlexPanel":"","%Name":"FP_options","alignItems":2,"children":[],"flexDirection":0,"height":{"unit":1,"value":80.0,},"justifyContent":1,"name":"FP_options","nodeColour":4282970755,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":100.0,},},
+            {"$GMRSpriteGraphic":"v1","%Name":"graphic_1875BAEA","animationSpeed":1.0,"colour":4284966759,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_1875BAEA","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_button","path":"sprites/spr_button/spr_button.yy",},"x":0.0,"y":0.0,},
+          ],"flexDirection":0,"height":{"unit":2,"value":100.0,},"justifyContent":3,"name":"FlexPanel_4","nodeColour":4294070856,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":100.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"UI_OPTION","nodeColour":4282937586,"paddingBottom":{"unit":1,"value":64.0,},"paddingLeft":{"unit":1,"value":64.0,},"paddingRight":{"unit":1,"value":64.0,},"paddingTop":{"unit":1,"value":64.0,},"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
+    {"$GMRUILayer":"v1","%Name":"UI_HUD","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"FlexPanel_2","alignItems":2,"children":[
+            {"$GMRInstance":"v4","%Name":"inst_40D61166","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_40D61166","objectId":{"name":"obj_btn_HUD","path":"objects/obj_btn_HUD/obj_btn_HUD.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+          ],"flexDirection":0,"height":{"unit":2,"value":100.0,},"justifyContent":1,"name":"FlexPanel_2","nodeColour":4282970698,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":33.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":0,"name":"UI_HUD","nodeColour":4294068343,"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
+    {"$GMRUILayer":"v1","%Name":"UI_START","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"FlexPanel","alignItems":2,"children":[
+            {"$GMRFlexPanel":"","%Name":"FlexPanel_1","alignItems":2,"children":[],"flexDirection":0,"height":{"unit":3,"value":69.0,},"justifyContent":1,"name":"FlexPanel_1","nodeColour":4282952178,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":349.0,},},
+            {"$GMRInstance":"v4","%Name":"inst_79428456","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_79428456","objectId":{"name":"btn_UI_comp_click","path":"objects/btn_UI_comp_click/btn_UI_comp_click.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":155.0,},
+          ],"flexDirection":0,"height":{"unit":3,"value":64.0,},"justifyContent":1,"name":"FlexPanel","nodeColour":4292538952,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":64.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"UI_START","nodeColour":4292364530,"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
+    {"$GMRUILayer":"v1","%Name":"UI_end","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"FlexPanel_2","alignItems":2,"children":[
+            {"$GMRFlexPanel":"","%Name":"FlexPanel_3","alignItems":2,"children":[
+                {"$GMRInstance":"v4","%Name":"inst_6BDE74C1","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6BDE74C1","objectId":{"name":"obj_button_start","path":"objects/obj_button_start/obj_button_start.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":8.0,},
+              ],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":1,"name":"FlexPanel_3","nodeColour":4282970847,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":16.0,},},
+            {"$GMRInstance":"v4","%Name":"inst_2DFE7A5","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2DFE7A5","objectId":{"name":"GUI_btn_END","path":"objects/GUI_btn_END/GUI_btn_END.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+          ],"flexDirection":0,"height":{"unit":2,"value":100.0,},"justifyContent":1,"name":"FlexPanel_2","nodeColour":4282970698,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":33.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":0,"name":"UI_end","nodeColour":4294068343,"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
+  ],
+  "locked":false,
+  "name":"RoomUI",
+  "parent":{
+    "name":"BLANK GAME FRAME",
+    "path":"BLANK GAME FRAME.yyp",
+  },
+  "resourceType":"GMRoomUI",
+  "resourceVersion":"2.0",
+  "viewspaceChildren":[],
+  "visible":true,
+}

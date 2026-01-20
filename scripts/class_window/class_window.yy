@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"class_window",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"class_window",
+  "parent":{
+    "name":"窗口配置",
+    "path":"folders/游戏脚本/窗口配置.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_load_OPTION",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_load_OPTION",
+  "parent":{
+    "name":"文件读写",
+    "path":"folders/游戏脚本/文件读写.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_UIlayer_cmd",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_UIlayer_cmd",
+  "parent":{
+    "name":"UI管理器",
+    "path":"folders/UI管理器.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

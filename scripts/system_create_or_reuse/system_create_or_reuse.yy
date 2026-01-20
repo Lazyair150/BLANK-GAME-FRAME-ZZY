@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"system_create_or_reuse",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"system_create_or_reuse",
+  "parent":{
+    "name":"对象池",
+    "path":"folders/容器/对象池.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

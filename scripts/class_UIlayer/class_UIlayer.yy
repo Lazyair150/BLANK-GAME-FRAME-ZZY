@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"class_UIlayer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"class_UIlayer",
+  "parent":{
+    "name":"UI管理器",
+    "path":"folders/UI管理器.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

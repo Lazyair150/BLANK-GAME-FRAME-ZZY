@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"class_audio",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"class_audio",
+  "parent":{
+    "name":"音量配置",
+    "path":"folders/游戏脚本/音量配置.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

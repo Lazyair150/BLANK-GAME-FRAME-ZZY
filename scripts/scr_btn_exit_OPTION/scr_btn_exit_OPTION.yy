@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_btn_exit_OPTION",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_btn_exit_OPTION",
+  "parent":{
+    "name":"菜单",
+    "path":"folders/UI管理器/菜单.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

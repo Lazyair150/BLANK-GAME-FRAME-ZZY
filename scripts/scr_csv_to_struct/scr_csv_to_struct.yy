@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_csv_to_struct",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_csv_to_struct",
+  "parent":{
+    "name":"路径管理",
+    "path":"folders/游戏脚本/路径管理.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

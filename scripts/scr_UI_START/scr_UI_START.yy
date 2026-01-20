@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_UI_START",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_UI_START",
+  "parent":{
+    "name":"菜单",
+    "path":"folders/UI管理器/菜单.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

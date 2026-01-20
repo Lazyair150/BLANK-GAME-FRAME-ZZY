@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"game_options",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"game_options",
+  "parent":{
+    "name":"文件读写",
+    "path":"folders/游戏脚本/文件读写.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

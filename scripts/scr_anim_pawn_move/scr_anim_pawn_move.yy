@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_anim_pawn_move",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_anim_pawn_move",
+  "parent":{
+    "name":"游戏脚本",
+    "path":"folders/游戏脚本.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

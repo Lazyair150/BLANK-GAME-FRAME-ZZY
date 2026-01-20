@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"file_path_init",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"file_path_init",
+  "parent":{
+    "name":"路径管理",
+    "path":"folders/游戏脚本/路径管理.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

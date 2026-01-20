@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"anim_line",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"anim_line",
+  "parent":{
+    "name":"动画",
+    "path":"folders/动画.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

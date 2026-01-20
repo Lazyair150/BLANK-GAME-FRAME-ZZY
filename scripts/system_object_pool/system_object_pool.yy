@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"system_object_pool",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"system_object_pool",
+  "parent":{
+    "name":"对象池",
+    "path":"folders/容器/对象池.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

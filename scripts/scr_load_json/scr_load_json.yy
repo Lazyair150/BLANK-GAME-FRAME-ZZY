@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_load_json",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_load_json",
+  "parent":{
+    "name":"JSON对话系统",
+    "path":"folders/游戏脚本/JSON对话系统.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

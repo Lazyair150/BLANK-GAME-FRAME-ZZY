@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_UI_switch",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_UI_switch",
+  "parent":{
+    "name":"UI管理器",
+    "path":"folders/UI管理器.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_actor_recreate",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_actor_recreate",
+  "parent":{
+    "name":"容器生命周期",
+    "path":"folders/容器/容器生命周期.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
