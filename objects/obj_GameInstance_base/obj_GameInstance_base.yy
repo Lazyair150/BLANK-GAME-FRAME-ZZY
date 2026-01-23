@@ -12,7 +12,7 @@
   ],
   "parent":{
     "name":"容器",
-    "path":"folders/容器.yy",
+    "path":"folders/架构/容器.yy",
   },
   "parentObjectId":{
     "name":"obj_Actor",
@@ -32,9 +32,9 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"init_RoomUI","filters":[],"listItems":[],"multiselect":false,"name":"init_RoomUI","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":4,},
-    {"$GMObjectProperty":"v2","%Name":"is_paused","filters":[],"listItems":[],"multiselect":false,"name":"is_paused","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
-    {"$GMObjectProperty":"v2","%Name":"object_pool","filters":[],"listItems":[],"multiselect":false,"name":"object_pool","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"Object_Pool\"","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"init_RoomUI","filters":[],"listItems":[],"multiselect":false,"name":"init_RoomUI","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"\"","varDescription":"以后要换初始界面就不需要动脚本了，配置化\r\n详见scr_UIlayer_init，actor容器管理的UI系统的初始化生命周期","varFriendlyName":"游戏启动时推入的初始UI层","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"is_paused","filters":[],"listItems":[],"multiselect":false,"name":"is_paused","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varFriendlyName":"标记暂停状态","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"object_pool","filters":[],"listItems":[],"multiselect":false,"name":"object_pool","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"Object_Pool\"","varDescription":"恢复时冻结对象实例池","varFriendlyName":"由object_pool维护对象池图层名","varType":4,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

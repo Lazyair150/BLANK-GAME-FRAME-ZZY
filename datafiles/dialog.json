@@ -1,0 +1,7 @@
+{
+    "enemy_taught": {
+        "speaker" : "Enemy",
+        "text" : "If you want it,then you have to take it",
+        "next" : "end"
+    }
+}

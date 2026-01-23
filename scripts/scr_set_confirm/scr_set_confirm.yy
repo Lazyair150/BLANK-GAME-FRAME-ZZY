@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_set_confirm",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_set_confirm",
+  "parent":{
+    "name":"UI相关脚本",
+    "path":"folders/UI实例/UI相关脚本.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

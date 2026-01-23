@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"draw_rectangle_outline",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"draw_rectangle_outline",
+  "parent":{
+    "name":"UI相关脚本",
+    "path":"folders/UI实例/UI相关脚本.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

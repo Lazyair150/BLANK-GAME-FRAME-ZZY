@@ -3,13 +3,15 @@
   "%Name":"obj_GI",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":32,"eventType":9,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":64,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_GI",
   "overriddenProperties":[],
   "parent":{
-    "name":"游戏实例",
-    "path":"folders/游戏实例.yy",
+    "name":"管理实例",
+    "path":"folders/游戏实例/管理实例.yy",
   },
   "parentObjectId":{
     "name":"obj_GameInstance_base",

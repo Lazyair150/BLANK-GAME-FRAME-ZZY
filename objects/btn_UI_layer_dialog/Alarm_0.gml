@@ -1,3 +1,4 @@
+///@description 打字机效果
 if !active exit;
 var len_in=string_length(input);
 var len_out=string_length(output);

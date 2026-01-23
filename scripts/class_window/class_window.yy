@@ -6,7 +6,7 @@
   "name":"class_window",
   "parent":{
     "name":"窗口配置",
-    "path":"folders/游戏脚本/窗口配置.yy",
+    "path":"folders/架构/容器/配置子系统/窗口配置.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

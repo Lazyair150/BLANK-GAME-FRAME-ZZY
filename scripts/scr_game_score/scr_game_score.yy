@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_game_score",
   "parent":{
-    "name":"文件读写",
-    "path":"folders/游戏脚本/文件读写.yy",
+    "name":"分数排行文件读写",
+    "path":"folders/游戏脚本/分数排行文件读写.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

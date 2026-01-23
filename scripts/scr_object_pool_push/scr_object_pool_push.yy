@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_object_pool_push",
   "parent":{
-    "name":"对象池",
-    "path":"folders/容器/对象池.yy",
+    "name":"对象池子系统",
+    "path":"folders/架构/容器/对象池子系统.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

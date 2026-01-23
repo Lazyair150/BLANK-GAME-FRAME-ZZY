@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_btn_exit_OPTION",
   "parent":{
-    "name":"菜单",
-    "path":"folders/UI管理器/菜单.yy",
+    "name":"配置子系统",
+    "path":"folders/架构/容器/配置子系统.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

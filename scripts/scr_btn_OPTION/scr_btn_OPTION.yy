@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_btn_OPTION",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_btn_OPTION",
+  "parent":{
+    "name":"配置子系统",
+    "path":"folders/架构/容器/配置子系统.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

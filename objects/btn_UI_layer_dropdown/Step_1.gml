@@ -1,5 +1,5 @@
 active =(layer_get_name(layer)==UI.active_ui);
-if (!active) exit;
+if !active exit;
 index =UI.active_btn;
 //区域
 var x1=x;

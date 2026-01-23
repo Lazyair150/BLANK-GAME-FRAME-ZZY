@@ -1,4 +1,4 @@
-///@description 动态状态划分
+///@description 动态状态划分,动画合集，谁的动画的合集？看名字，player，如果是enemy，就需要新脚本
 //自定义状态
 function anim_coll_player(){
 	static _idle=ANIM_LINE_OPEN

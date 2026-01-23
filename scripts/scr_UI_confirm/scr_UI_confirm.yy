@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_UI_confirm",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_UI_confirm",
+  "parent":{
+    "name":"确认界面",
+    "path":"folders/UI实例/实现UI界面功能与各自界面包含的组件/确认界面.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

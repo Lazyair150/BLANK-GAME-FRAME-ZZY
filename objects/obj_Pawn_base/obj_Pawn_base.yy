@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"容器",
-    "path":"folders/容器.yy",
+    "path":"folders/架构/容器.yy",
   },
   "parentObjectId":{
     "name":"obj_Actor",

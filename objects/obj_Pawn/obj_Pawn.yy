@@ -6,8 +6,8 @@
   "name":"obj_Pawn",
   "overriddenProperties":[],
   "parent":{
-    "name":"棋子",
-    "path":"folders/游戏实例/棋子.yy",
+    "name":"管理实例",
+    "path":"folders/游戏实例/管理实例.yy",
   },
   "parentObjectId":{
     "name":"obj_Pawn_base",
@@ -33,7 +33,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Sprite1",
+    "path":"sprites/Sprite1/Sprite1.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

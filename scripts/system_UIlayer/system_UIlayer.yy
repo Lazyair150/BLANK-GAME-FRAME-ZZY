@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"system_UIlayer",
   "parent":{
-    "name":"UI管理器",
-    "path":"folders/UI管理器.yy",
+    "name":"UI管理子系统",
+    "path":"folders/架构/容器/UI管理子系统.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

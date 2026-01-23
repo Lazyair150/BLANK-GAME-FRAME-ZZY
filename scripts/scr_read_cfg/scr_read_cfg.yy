@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_read_cfg",
   "parent":{
-    "name":"路径管理",
-    "path":"folders/游戏脚本/路径管理.yy",
+    "name":"属性读取",
+    "path":"folders/游戏脚本/GM系统/读取配置/属性读取.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

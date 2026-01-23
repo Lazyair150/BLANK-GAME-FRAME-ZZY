@@ -6,8 +6,8 @@
   "name":"btn_UI_layer_base",
   "overriddenProperties":[],
   "parent":{
-    "name":"界面",
-    "path":"folders/UI管理器/界面.yy",
+    "name":"界面级按钮",
+    "path":"folders/UI实例/界面级按钮.yy",
   },
   "parentObjectId":{
     "name":"obj_button_base",
@@ -27,8 +27,8 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"owner_layer","filters":[],"listItems":[],"multiselect":false,"name":"owner_layer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
-    {"$GMObjectProperty":"v2","%Name":"options","filters":[],"listItems":[],"multiselect":false,"name":"options","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[]","varFriendlyName":"选项列表","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"owner_layer","filters":[],"listItems":[],"multiselect":false,"name":"owner_layer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varFriendlyName":"text的所属UI图层名称","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"options","filters":[],"listItems":[],"multiselect":false,"name":"options","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[]","varFriendlyName":"下拉菜单选项列表","varType":4,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"actor_create",
   "parent":{
-    "name":"actor开头",
-    "path":"folders/容器/actor开头.yy",
+    "name":"对象池子系统",
+    "path":"folders/架构/容器/对象池子系统.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

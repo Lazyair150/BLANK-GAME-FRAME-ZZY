@@ -1,3 +1,10 @@
+///@function scr_object_pool_create
+///@param {number} _x
+///@param {number} _y
+///@param {number} _depth
+///@param {object} _obj
+///@param {object} _owner
+///@description 直接创建新实例并注册到对象池
 function scr_object_pool_create(_x,_y,_depth,_obj,_owner)
 {
 	var _temp =noone;

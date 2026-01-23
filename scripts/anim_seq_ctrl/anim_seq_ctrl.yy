@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"anim_seq_ctrl",
   "parent":{
-    "name":"序列动画",
-    "path":"folders/动画/序列动画.yy",
+    "name":"动画",
+    "path":"folders/动画.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

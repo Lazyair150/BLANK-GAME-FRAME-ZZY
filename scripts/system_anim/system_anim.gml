@@ -138,7 +138,7 @@ function anim_line_update_forward()
 	return changed;//返回是否发生帧切换
 }
 //反向播放更新
-function anim_line_update_backforward()
+function anim_line_update_backward()
 {
 	var line =anim.line;
 	var frames =line.frame;

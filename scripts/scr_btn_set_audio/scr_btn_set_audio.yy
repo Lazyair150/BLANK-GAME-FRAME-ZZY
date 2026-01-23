@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_btn_set_audio",
   "parent":{
-    "name":"菜单",
-    "path":"folders/UI管理器/菜单.yy",
+    "name":"窗口配置",
+    "path":"folders/架构/容器/配置子系统/窗口配置.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -1,4 +1,4 @@
-///@description 上下移动
+///@description 上下移动对话的回答选择事件可以使用
 // You can write your code in this edditor
 var is_up=keyboard_check_pressed(ord("W"));
 var is_down=keyboard_check_pressed(ord("S"));

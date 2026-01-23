@@ -11,8 +11,8 @@
   "name":"btn_UI_layer_dialog",
   "overriddenProperties":[],
   "parent":{
-    "name":"界面",
-    "path":"folders/UI管理器/界面.yy",
+    "name":"界面级按钮",
+    "path":"folders/UI实例/界面级按钮.yy",
   },
   "parentObjectId":{
     "name":"btn_UI_layer_base",
@@ -32,12 +32,12 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"text_message","filters":[],"listItems":[],"multiselect":false,"name":"text_message","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"text_message","filters":[],"listItems":[],"multiselect":false,"name":"text_message","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varFriendlyName":"对话内容文本UI绑定ID","varType":2,},
     {"$GMObjectProperty":"v2","%Name":"name","filters":[],"listItems":[],"multiselect":false,"name":"name","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
-    {"$GMObjectProperty":"v2","%Name":"input","filters":[],"listItems":[],"multiselect":false,"name":"input","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
-    {"$GMObjectProperty":"v2","%Name":"output","filters":[],"listItems":[],"multiselect":false,"name":"output","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
-    {"$GMObjectProperty":"v2","%Name":"spd","filters":[],"listItems":[],"multiselect":false,"name":"spd","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"10","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"dialog","filters":[],"listItems":[],"multiselect":false,"name":"dialog","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"input","filters":[],"listItems":[],"multiselect":false,"name":"input","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varFriendlyName":"待显示的完整对话文本","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"output","filters":[],"listItems":[],"multiselect":false,"name":"output","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varFriendlyName":"打字机效果显示当前文本","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"spd","filters":[],"listItems":[],"multiselect":false,"name":"spd","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"10","varFriendlyName":"打字机字符显示间隔（帧）","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"dialog","filters":[],"listItems":[],"multiselect":false,"name":"dialog","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varFriendlyName":"当前对话数据（发言人、文本、下一条）","varType":2,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

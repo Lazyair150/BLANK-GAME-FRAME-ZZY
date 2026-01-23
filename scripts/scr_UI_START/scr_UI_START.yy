@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_UI_START",
   "parent":{
-    "name":"菜单",
-    "path":"folders/UI管理器/菜单.yy",
+    "name":"开始界面",
+    "path":"folders/UI实例/实现UI界面功能与各自界面包含的组件/开始界面.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

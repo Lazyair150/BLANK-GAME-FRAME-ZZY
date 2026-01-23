@@ -11,8 +11,8 @@
   "name":"btn_UI_comp_click",
   "overriddenProperties":[],
   "parent":{
-    "name":"组件",
-    "path":"folders/UI管理器/组件.yy",
+    "name":"组件级按钮",
+    "path":"folders/UI实例/组件级按钮.yy",
   },
   "parentObjectId":{
     "name":"btn_UI_comp_base",

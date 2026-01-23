@@ -6,6 +6,7 @@ function scr_UI_PAUSED(index){
 			break;
 		case 1:
 			scr_btn_OPTION();
+			//scr_UI_switch("UI_OPTOION","PUSH");
 			break;
 		case 2:
 			scr_UI_switch("","POP","RESUME");

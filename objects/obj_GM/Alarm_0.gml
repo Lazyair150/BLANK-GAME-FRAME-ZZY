@@ -1,13 +1,12 @@
 var item=irandom(9);
 var inst=noone;
-//
+//尝试生成特殊奖励
 if item==0 inst=actor_create_or_reuse(
 	irandom_range(1,8)*16,32,-32,
 	obj_chest,obj_GM
 );
-
-
-var inst=actor_create_or_reuse(
+//生成普通金币
+else inst =actor_create_or_reuse(
 	irandom_range(1,8)*16,32,-32,
 	obj_coin,obj_GM
 );

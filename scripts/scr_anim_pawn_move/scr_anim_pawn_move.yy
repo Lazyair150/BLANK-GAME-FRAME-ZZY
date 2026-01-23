@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_anim_pawn_move",
   "parent":{
-    "name":"游戏脚本",
-    "path":"folders/游戏脚本.yy",
+    "name":"动画控制",
+    "path":"folders/游戏脚本/动画控制.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

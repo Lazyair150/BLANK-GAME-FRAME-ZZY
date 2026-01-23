@@ -1,3 +1,4 @@
+///@description 数据反序列化脚本，使用在GM中
 function scr_csv_to_struct(_path){
 	var result=[];
 	var line="";
@@ -18,7 +19,7 @@ function scr_csv_to_struct(_path){
 		//从第一列开始（跳过object名
 		for(var i=1;i<array_length(header);i++)
 		{
-			var val=rom[i];
+			var val=row[i];
 			switch(string_trim(types[i]))
 			{
 				case "real":
@@ -30,7 +31,7 @@ function scr_csv_to_struct(_path){
 			}
 		};
 		//第零行作为key
-		result[$row[0]]=datas;
+		result[$row[0]]=data;
 	}
 	file_text_close(file);
 	return result;

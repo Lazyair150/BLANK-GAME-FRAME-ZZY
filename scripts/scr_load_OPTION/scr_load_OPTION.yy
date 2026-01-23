@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_load_OPTION",
   "parent":{
-    "name":"文件读写",
-    "path":"folders/游戏脚本/文件读写.yy",
+    "name":"配置子系统",
+    "path":"folders/架构/容器/配置子系统.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

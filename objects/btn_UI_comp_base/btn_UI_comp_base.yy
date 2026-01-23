@@ -11,8 +11,8 @@
   "name":"btn_UI_comp_base",
   "overriddenProperties":[],
   "parent":{
-    "name":"组件",
-    "path":"folders/UI管理器/组件.yy",
+    "name":"组件级按钮",
+    "path":"folders/UI实例/组件级按钮.yy",
   },
   "parentObjectId":{
     "name":"obj_button_base",
@@ -32,8 +32,8 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"btn_lase","filters":[],"listItems":[],"multiselect":false,"name":"btn_lase","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"btn_next","filters":[],"listItems":[],"multiselect":false,"name":"btn_next","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"btn_lase","filters":[],"listItems":[],"multiselect":false,"name":"btn_lase","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varFriendlyName":"上一个关联按钮索引","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"btn_next","filters":[],"listItems":[],"multiselect":false,"name":"btn_next","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varFriendlyName":"下一个关联按钮","varType":0,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

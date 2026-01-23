@@ -6,7 +6,7 @@
   "name":"class_audio",
   "parent":{
     "name":"音量配置",
-    "path":"folders/游戏脚本/音量配置.yy",
+    "path":"folders/架构/容器/配置子系统/音量配置.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

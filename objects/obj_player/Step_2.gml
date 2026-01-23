@@ -2,6 +2,7 @@
 	//死亡动画
 	//image_index=3;
 	//image_speed=0;
+//本应该是使用移动脚本，但是用状态机
 if timer>0
 {
 

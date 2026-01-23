@@ -9,8 +9,8 @@
   "name":"GUI_btn_END",
   "overriddenProperties":[],
   "parent":{
-    "name":"按钮",
-    "path":"folders/UI管理器/按钮.yy",
+    "name":"HUD界面",
+    "path":"folders/UI实例/HUD界面.yy",
   },
   "parentObjectId":{
     "name":"obj_button_base",
@@ -33,7 +33,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_button",
+    "path":"sprites/spr_button/spr_button.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"file_path_init",
   "parent":{
-    "name":"路径管理",
-    "path":"folders/游戏脚本/路径管理.yy",
+    "name":"配置路径管理",
+    "path":"folders/架构/容器/配置子系统/配置路径管理.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
